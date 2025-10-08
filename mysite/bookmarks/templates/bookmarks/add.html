@@ -1,0 +1,9 @@
+<h2>Add Bookmark</h2>
+<form method="post">{% csrf_token %}
+  {{ form.as_p }}
+  {% if form.non_field_errors %}
+    <div class="errors">{{ form.non_field_errors }}</div>
+  {% endif %}
+  <button type="submit">Add</button>
+</form>
+<a href="{% url 'bookmark_list' %}">Back to list</a>

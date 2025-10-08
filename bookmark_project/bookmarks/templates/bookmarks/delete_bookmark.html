@@ -1,0 +1,9 @@
+{% extends 'bookmarks/base.html' %}
+{% block content %}
+<h2>Delete Bookmark</h2>
+<p>Are you sure you want to delete "{{ bookmark.title }}"?</p>
+<form method="POST">{% csrf_token %}
+<button type="submit">Yes, Delete</button>
+<a href="{% url 'bookmark_list' %}">Cancel</a>
+</form>
+{% endblock %}

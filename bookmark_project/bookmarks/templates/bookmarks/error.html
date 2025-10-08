@@ -1,0 +1,6 @@
+{% extends 'bookmarks/base.html' %}
+{% block content %}
+<h2>Error</h2>
+<p>{{ message }}</p>
+<a href="{% url 'bookmark_list' %}">Go Back</a>
+{% endblock %}
